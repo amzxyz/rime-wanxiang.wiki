@@ -4,6 +4,8 @@
 
 ## 🛠️ 一、 YAML 配置详解
 
+可通过option开关 [预测关, 预测开]进行切换预测状态。
+
 在你的 `xxx.schema.yaml` 或 `custom.yaml` 中，可以通过 `user_predict` 节点调整引擎的“脾气”。
 
 | 配置项 | 默认值 | 说明 |
