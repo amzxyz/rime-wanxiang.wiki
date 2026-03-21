@@ -76,7 +76,7 @@ $$Score = Count \times DecayRate^{AgeDays}$$
 
 **Q: 在手机上按下回退键，为什么整个输入框都空了？** A: 这是为了对齐手机端的底层操作。因为联想占位符是虚拟编码，部分删除会导致非法字节（乱码）。我们将其对齐为“回退即停止联想”的操作习惯。
 
-**Q: 导出/导入数据怎么操作？** A: 在输入码中打出 `outpredict` 即可将数据序列化到用户文件夹；打出 `inpredict` 则执行基于 LWW (Last Write Wins) 策略的智能合并。
+**Q: 导出/导入数据怎么操作？** A: 在输入码中打出 `/outpredict` 即可将数据序列化到用户文件夹；打出 `/inpredict` 则执行基于 LWW (Last Write Wins) 策略的智能合并。导出文件名：predict_export.txt ， 导入文件名：predict_import.txt
 
 ---
 *Wiki 维护者：amzxyz*
