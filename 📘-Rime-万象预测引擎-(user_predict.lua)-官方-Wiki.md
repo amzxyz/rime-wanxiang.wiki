@@ -31,14 +31,6 @@
 只需三步，即可将这台引擎完美嵌入你的 Rime 方案中。
 
 ### 第一步：注册 Lua 脚本
-将 `user_predict.lua` 放入 `rime/lua/` 目录下。然后在你的 `rime.lua` 文件中添加以下注册代码：
-```lua
-local user_predict = require("user_predict")
-user_predict_processor = user_predict.P
-user_predict_translator = user_predict.T
-user_predict_filter = user_predict.F
-第二步：挂载引擎与快捷开关
-打开你的方案文件（如 xxx.schema.yaml 或 custom.yaml），在 switches 中添加总开关，并在 engine 中按正确顺序挂载三剑客：
 
 YAML
 switches:
