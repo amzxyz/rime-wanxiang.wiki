@@ -37,7 +37,7 @@ switches:
   - name: prediction
     states: [ 联想关, 联想开 ]
     reset: 1  # 1 为默认开启联想，0 为默认关闭
-
+```
 engine:
   processors:
     - lua_processor@user_predict_processor   # ⚠️ 必须放在靠前位置（如 key_binder 前面），以确保精准拦截按键
@@ -49,6 +49,8 @@ engine:
     # ... 其他 filters ...
     - lua_filter@user_predict_filter         # ⚠️ 建议放在靠后位置，负责最终的候选词实时提权调频
 第三步：自定义个性化参数 (可选)
+```
+
 在方案文件的根节点（与 engine 同级）添加 user_predict 配置树，你可以根据个人手感精细微调：
 
 ```YAML
