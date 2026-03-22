@@ -40,14 +40,14 @@ switches:
 ```
 engine:
   processors:
-    - lua_processor@user_predict_processor   # ⚠️ 必须放在靠前位置（如 key_binder 前面），以确保精准拦截按键
+    - lua_processor@*user_predict*P      # ⚠️ 必须放在靠前位置（如 key_binder 前面），以确保精准拦截按键
     # ... 其他 processors ...
   translators:
     # ... 其他 translators ...
-    - lua_translator@user_predict_translator # 负责生成上屏后的预测候选词
+    - lua_translator@*user_predict*T     # 负责生成上屏后的预测候选词
   filters:
     # ... 其他 filters ...
-    - lua_filter@user_predict_filter         # ⚠️ 建议放在靠后位置，负责最终的候选词实时提权调频
+    - lua_filter@*user_predict*F         # ⚠️ 建议放在靠后位置，负责最终的候选词实时提权调频
 第三步：自定义个性化参数 (可选)
 ```
 
