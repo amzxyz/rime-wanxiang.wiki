@@ -45,9 +45,9 @@ $$Score = Count \times DecayRate^{\frac{AgeInSeconds}{86400}} \times Multiplier$
 
 ### 🛠️ 三、 极简安装与 YAML 配置指南
 
-只需三步，即可将这台引擎完美嵌入你的 Rime 方案中。
+只需2步，即可将这台引擎完美嵌入你的 Rime 方案中。
 
-### 第一步：注册 Lua 脚本
+### 第1步：注册 Lua 脚本
 
 ```YAML
 switches:
@@ -66,7 +66,7 @@ engine:
     # ... 其他 filters ...
     - lua_filter@*user_predict*F         # ⚠️ 负责最终的候选词实时提权调频
 ```
-第三步：自定义个性化参数 (可选)
+第2步：自定义个性化参数 (可选)
 在方案文件的根节点（与 engine 同级）添加 user_predict 配置树，精细微调你的手感：
 
 ```YAML
